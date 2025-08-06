@@ -2,6 +2,10 @@
 
 An MCP server implementation that provides tools for managing qualitative research knowledge graphs, enabling structured representation of research projects, participants, interviews, observations, codes, themes, and findings. This server helps qualitative researchers organize their data, track their analysis process, develop themes, and generate insights from rich textual data.
 
+<a href="https://glama.ai/mcp/servers/@tejpalvirk/qualitativeresearch">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tejpalvirk/qualitativeresearch/badge" alt="Qualitative Researcher Server MCP server" />
+</a>
+
 ## Features
 
 - **Persistent Research Context**: Maintain a structured knowledge graph of research entities and relationships across multiple analysis sessions
@@ -107,7 +111,7 @@ Retrieves information from the knowledge graph:
 
 ## Domain-Specific Functions
 
-The Qualitative Researcher MCP Server includes specialized domain functions for qualitative research:
+The Qualitative Research MCP Server includes specialized domain functions for qualitative research:
 
 - **getProjectOverview**: Comprehensive view of a project including research questions, methodology, participants, data sources
 - **getParticipantProfile**: Detailed profile of a participant including demographics, interviews, and quotes
